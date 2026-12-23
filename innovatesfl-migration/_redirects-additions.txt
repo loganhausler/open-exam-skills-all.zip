@@ -1,0 +1,26 @@
+# Add these lines to the TOP of the site's Netlify _redirects file.
+# They fix the 22 old innovatesfl.com addresses that currently show "404 not found".
+# Format: old-path   new-path   301
+
+/security-system-technology/qolsys-technology-documentation/   /support/            301
+/security-system-technology/arlo-technology/                   /equipment/#cameras  301
+/security-system-technology/device-videos/                     /support/            301
+/security-system-technology/panel-feature-videos/              /support/            301
+/security-system-technology/help-videos/                       /support/            301
+/support/alarm-com-help-page/                                  /support/            301
+/monitoring-agreement/                                         /terms/              301
+/diy-security-system-installation/magnetic-interference-testing/  /magnetic-mounts/ 301
+/diy-security-system-installation/adhesive-testing/            /magnetic-mounts/    301
+/patented-magnetic-mounting/                                   /magnetic-mounts/    301
+/prioritizing-life-safety-first/                               /about/              301
+/smarter-communities-builder-group/                            /dealers/            301
+/builder-shop-page/                                            /dealers/            301
+/diy-security-kits/                                            /equipment/          301
+/shop-wellness-sensors/                                        /aging-in-place/     301
+/shop-diy-security/                                            /equipment/          301
+/diy-security-automation-shop-page/                            /equipment/          301
+/shop/                                                         /equipment/          301
+/wired-or-wireless-security-cameras/                           /equipment/#cameras  301
+/best-security-camera-for-night/                               /equipment/#cameras  301
+/commercial-security-must-haves-bend-oregon/                   /business/           301
+/essential-security-system-features-bend-homes/                /home-security/      301
